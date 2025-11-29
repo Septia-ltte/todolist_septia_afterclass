@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #2a1e29;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+  color: #fff;
+}
+
+.container {
+  background: #3a263a;
+  margin-top: 5%;
+  padding: 4rem;
+  width: 600px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(255, 140, 200, 0.25);
+  border: 2px solid rgba(255, 180, 220, 0.4);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 22px;
+  font-size: 3rem;
+  color: #ffd5f0;
+}
+
+.input-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+#taskInput {
+  flex: 1;
+  padding: 17px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  background: #f3dbe7;
+  color: #3b3137;
+}
+
+button {
+  padding: 10px 30px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #fff;
+  background: #d4678e;
+  font-size: 15px;
+}
+
+button:hover {
+  background: #e8769b;
+}
+
+#clearAllBtn {
+  margin-top: 18px;
+  width: 100%;
+  background: #d4577e;
+  padding: 15px;
+  font-size: 15px;
+}
+
+#taskList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+#taskList li {
+  background: #ffffff;
+  color: #333;
+}
+
+.done-checkbox {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+#taskList li span {
+  flex: 1;
+  margin-left: 12px;
+  font-size: 16px;
+}
+
+#taskList li button {
+  margin-left: 10px;
+  background: #d36587;
+}
+
+#taskList li button:hover {
+  background: #e57ba0;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 20px;
+  }
+
+  .container {
+    width: 100%;
+    padding: 25px;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+
+  .input-row {
+    flex-direction: column;
+  }
+
+  #taskInput {
+    width: 100%;
+    font-size: 15px;
+  }
+
+  .input-row button {
+    width: 100%;
+    font-size: 15px;
+  }
+
+  #taskList li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  #taskList li span {
+    margin-left: 0;
+  }
+
+  #taskList li button {
+    width: 100%;
+    margin: 0;
+  }
+
+  #clearAllBtn {
+    font-size: 15px;
+  }
+}
